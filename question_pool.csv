@@ -1,0 +1,101 @@
+id,role,workflow,style,theme,session_intent_tag,question
+1,student,essay_writing,short,verification,stuck,Did you check if the argument AI gave you is actually aligned with your logic?
+2,student,essay_writing,short,alternatives,explore,What would your opening argument have looked like without AI?
+3,student,essay_writing,short,learning_impact,write_for_me,Which part of this essay still reflects your own thinking?
+4,student,essay_writing,short,patterns,check_own_work,Do you notice what triggers you to reach out to AI during writing?
+5,student,essay_writing,short,feeling,stuck,How confident are you in defending what you wrote yourself while AI helped you?
+6,student,essay_writing,balanced,verification,stuck,"When you read the AI output, did you question any of the claims before using them?"
+7,student,essay_writing,balanced,alternatives,explore,"If AI wasn't available, what source or method would you have used instead?"
+8,student,essay_writing,balanced,learning_impact,write_for_me,What writing skill did you practice today or did AI practice it for you?
+9,student,essay_writing,balanced,patterns,check_own_work,At what point in your writing process do you use AI and why?
+10,student,essay_writing,balanced,feeling,stuck,"If your teacher read your essay knowing AI helped, how would you justify your choices about your AI contribution?"
+11,student,essay_writing,indepth,verification,stuck,Could you reconstruct the argument AI made for you using only your own knowledge and sources?
+12,student,essay_writing,indepth,alternatives,explore,What does it say about your confidence as a writer that AI was your first move here?
+13,student,essay_writing,indepth,learning_impact,write_for_me,"If AI wrote the structure and you filled in the details, who authored this essay?"
+14,student,essay_writing,indepth,patterns,check_own_work,What pattern do you notice in when and why you rely on AI during essay writing?
+15,student,essay_writing,indepth,feeling,stuck,What would it take for you to feel the final essay is genuinely yours?
+16,student,literature_review,short,verification,stuck,Did you verify that the sources AI mentioned actually exist?
+17,student,literature_review,short,alternatives,explore,"Which source did you find yourself, without AI?"
+18,student,literature_review,short,learning_impact,write_for_me,"Are you reading the sources, or trusting AI's summary of them?"
+19,student,literature_review,short,patterns,check_own_work,How often do you cross-check what AI tells you about a source?
+20,student,literature_review,short,feeling,stuck,How sure are you that the sources AI suggested are credible?
+21,student,literature_review,balanced,verification,stuck,"Did you open and read the papers AI suggested, or did you use its summary?"
+22,student,literature_review,balanced,alternatives,explore,What search strategy would you have used if AI wasn't available for this review?
+23,student,literature_review,balanced,learning_impact,write_for_me,"What have you learned about the topic itself, not just what AI reported about it?"
+24,student,literature_review,balanced,patterns,check_own_work,"Do you notice yourself skipping sources that AI rates as less relevant, even before reading them?"
+25,student,literature_review,balanced,feeling,stuck,"When AI summarises a paper for you, how do you decide whether to trust it?"
+26,student,literature_review,indepth,verification,stuck,"If a claim in your review is challenged, can you defend it using your own reading of the source?"
+27,student,literature_review,indepth,alternatives,explore,What does outsourcing source selection to AI mean for the independence of your literature review?
+28,student,literature_review,indepth,learning_impact,write_for_me,Which critical reading skills are you building and which are you letting AI perform instead?
+29,student,literature_review,indepth,patterns,check_own_work,At what point does AI assistance in a literature review become AI authorship of your research perspective?
+30,student,literature_review,indepth,feeling,stuck,How would you feel if a peer found a key source you missed because you relied on AI's selection?
+31,student,coding,short,verification,stuck,Did you test the code AI gave you before using it?
+32,student,coding,short,alternatives,explore,Could you have solved this coding problem without AI?
+33,student,coding,short,learning_impact,write_for_me,Do you understand what each line of the AI-generated code does?
+34,student,coding,short,patterns,check_own_work,"When do you reach for AI while coding: the moment you get stuck, or earlier?"
+35,student,coding,short,feeling,stuck,How would you feel if someone asked you to explain the code AI wrote for you?
+36,student,coding,balanced,verification,stuck,"Did you run and test the code AI gave you, or did you trust it would work?"
+37,student,coding,balanced,alternatives,explore,What debugging approach would you have tried first if AI wasn't an option?
+38,student,coding,balanced,learning_impact,write_for_me,Which parts of this coding task did you actually learn from and which did AI shortcut for you?
+39,student,coding,balanced,patterns,check_own_work,Do you notice a pattern in the types of problems that send you straight to AI?
+40,student,coding,balanced,feeling,stuck,"If you had to submit this code in an exam without AI, how prepared do you feel?"
+41,student,coding,indepth,verification,stuck,"If this code breaks in production, could you debug it without AI's help?"
+42,student,coding,indepth,alternatives,explore,What does it mean for your growth as a developer if AI solves your hardest problems for you?
+43,student,coding,indepth,learning_impact,write_for_me,Which coding concepts are you internalizing and which are you outsourcing to AI permanently?
+44,student,coding,indepth,patterns,check_own_work,At what point does using AI for code stop being assistance and start being dependency?
+45,student,coding,indepth,feeling,stuck,How confident are you that you could rebuild this solution from scratch if asked?
+46,student,other,short,verification,stuck,Did you check the AI output before using it?
+47,student,other,short,alternatives,explore,What would you have done in this task if AI wasn't available?
+48,student,other,short,learning_impact,write_for_me,What did you personally contribute to this task?
+49,student,other,balanced,verification,stuck,How did you decide whether to trust what AI gave you?
+50,student,other,balanced,learning_impact,write_for_me,"What skill or knowledge did this task build in you, separate from what AI provided?"
+51,student,other,indepth,alternatives,explore,What does your choice to use AI here tell you about how you approach this type of work?
+52,student,other,indepth,feeling,stuck,"If you had to explain your process to someone, how much of it would you describe as yours?"
+53,teacher,lesson_planning,short,verification,stuck,Did you check whether the lesson structure AI suggested fits your specific students?
+54,teacher,lesson_planning,short,alternatives,explore,What would your instinct have suggested for this lesson before asking AI?
+55,teacher,lesson_planning,short,learning_impact,write_for_me,Which part of this lesson plan still reflects your knowledge of your students?
+56,teacher,lesson_planning,short,patterns,check_own_work,How often do you start lesson planning by asking AI rather than your own expertise?
+57,teacher,lesson_planning,short,feeling,stuck,How confident are you that this AI-assisted plan will actually work in your classroom?
+58,teacher,lesson_planning,balanced,verification,stuck,How did you verify that the learning goals AI proposed are aligned with your curriculum?
+59,teacher,lesson_planning,balanced,alternatives,explore,What teaching approach would you have designed without AI and what might it have done differently?
+60,teacher,lesson_planning,balanced,learning_impact,write_for_me,What professional judgment did you exercise in this plan and where did you defer to AI?
+61,teacher,lesson_planning,balanced,patterns,check_own_work,Do you notice which aspects of lesson planning you trust AI for versus where you trust yourself?
+62,teacher,lesson_planning,balanced,feeling,stuck,"If a colleague asked you to explain the pedagogical choices in this plan, what would you say?"
+63,teacher,lesson_planning,indepth,verification,stuck,Could you defend every element of this lesson plan as appropriate for your specific students without referencing AI?
+64,teacher,lesson_planning,indepth,alternatives,explore,What does it mean for your professional development if AI increasingly makes the first pedagogical move?
+65,teacher,lesson_planning,indepth,learning_impact,write_for_me,Which aspects of lesson design are you still actively developing and which have you handed to AI?
+66,teacher,lesson_planning,indepth,patterns,check_own_work,When do you trust AI's pedagogical suggestions over your own and what drives that?
+67,teacher,lesson_planning,indepth,feeling,stuck,"If your students struggle with this lesson, how much of the design would you be able to critically evaluate yourself?"
+68,teacher,feedback_generation,short,verification,stuck,Did you read the AI-generated feedback carefully before sending it to the student?
+69,teacher,feedback_generation,short,alternatives,explore,What feedback would you have written from your own observation of this student?
+70,teacher,feedback_generation,short,learning_impact,write_for_me,How much of this feedback reflects your actual knowledge of the student?
+71,teacher,feedback_generation,short,feeling,stuck,Would you be comfortable if the student knew AI wrote part of this feedback?
+72,teacher,feedback_generation,balanced,verification,stuck,How did you check that the AI feedback is fair and accurate for this specific student?
+73,teacher,feedback_generation,balanced,alternatives,explore,What would this feedback look like if it came entirely from your professional judgment?
+74,teacher,feedback_generation,balanced,learning_impact,write_for_me,"Which part of giving feedback — the observation, the judgment or the phrasing — did AI do for you?"
+75,teacher,feedback_generation,balanced,feeling,stuck,How would you feel if a student or parent questioned the personalisation of this AI-assisted feedback?
+76,teacher,feedback_generation,indepth,verification,stuck,Can you stand behind every piece of feedback here as a fair and accurate reflection of this student's work?
+77,teacher,feedback_generation,indepth,alternatives,explore,What does it mean for the student-teacher relationship if AI mediates the feedback you give?
+78,teacher,feedback_generation,indepth,learning_impact,write_for_me,Which professional skill — noticing judging or communicating — are you still actively practising versus outsourcing?
+79,teacher,feedback_generation,indepth,patterns,check_own_work,At what point does AI-assisted feedback stop being efficient and start being less honest to the student?
+80,teacher,feedback_generation,indepth,feeling,stuck,If this student challenges the feedback how prepared are you to defend it from your own professional standpoint?
+81,teacher,research_writing,short,verification,stuck,Did you verify the claims or sources AI included in your draft?
+82,teacher,research_writing,short,alternatives,explore,What argument would you have built here without AI's input?
+83,teacher,research_writing,short,learning_impact,write_for_me,Which part of this research writing is genuinely your intellectual contribution?
+84,teacher,research_writing,short,feeling,stuck,How comfortable are you submitting this if a colleague asked about your sources?
+85,teacher,research_writing,balanced,verification,stuck,How did you check that the sources and claims AI suggested are accurate and relevant?
+86,teacher,research_writing,balanced,alternatives,explore,What would your research argument look like if you had built it from your own reading first?
+87,teacher,research_writing,balanced,learning_impact,write_for_me,Which part of the research process — finding synthesizing or arguing — did AI do for you?
+88,teacher,research_writing,balanced,patterns,check_own_work,Do you notice at what stage of writing you turn to AI and why that stage?
+89,teacher,research_writing,balanced,feeling,stuck,If a reviewer asked you to explain your methodology how much of it could you describe as your own?
+90,teacher,research_writing,indepth,verification,stuck,Could you reconstruct the argument and evidence in this piece from your own reading and knowledge?
+91,teacher,research_writing,indepth,alternatives,explore,What does relying on AI at this stage of research writing mean for the development of your scholarly voice?
+92,teacher,research_writing,indepth,learning_impact,write_for_me,Which research competencies are you building and which are you consistently delegating to AI?
+93,teacher,research_writing,indepth,patterns,check_own_work,At what point does AI assistance in academic writing cross into a problem of intellectual honesty?
+94,teacher,research_writing,indepth,feeling,stuck,How would you feel presenting this research if someone asked which ideas were originally yours?
+95,teacher,other,short,verification,stuck,Did you review the AI output critically before using it in your work?
+96,teacher,other,short,alternatives,explore,What would your professional instinct have suggested here without AI?
+97,teacher,other,balanced,verification,stuck,How did you decide whether the AI output was appropriate for your professional context?
+98,teacher,other,balanced,learning_impact,write_for_me,What professional judgment did you exercise and where did you let AI decide?
+99,teacher,other,indepth,alternatives,explore,What does this use of AI tell you about how you approach your professional responsibilities?
+100,teacher,other,indepth,feeling,stuck,If a colleague saw exactly how you used AI here what would you want them to understand about your process?
